@@ -2,4 +2,4 @@ local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 
 -- Mengeluarkan pemain dari server dengan pesan kustom
-LocalPlayer:Kick("Script outdated get a new one on my channel Namedwilliam.")
+LocalPlayer:Kick("Script outdated get a new one on my channel WilliamScripter5.")
